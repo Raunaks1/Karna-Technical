@@ -10,8 +10,9 @@ export default function Hero() {
           alt="Karna Technical Fire & Safety Services team"
           fill
           sizes="100vw"
-          className="object-cover object-center"
+          className="object-cover object-[center_20%]"
           priority
+          unoptimized
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
 
@@ -24,8 +25,7 @@ export default function Hero() {
               <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-heading font-extrabold text-white leading-[1.1] mb-4">
                 Karna Tech<br />
                 <span className="text-primary">Engineering</span><br />
-                Service Pvt Ltd.
-               
+                <span className="text-white">Service Pvt Ltd.</span>
               </h1>
               <p className="text-gray-200 text-base md:text-lg max-w-md mb-4 leading-relaxed">
                 A professionally managed organization providing comprehensive Engineering, Manpower, Fire & Safety, Training, Equipment, Audit, and Compliance Services.
