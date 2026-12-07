@@ -22,9 +22,10 @@ export default function Hero() {
                 Safety First · Belonging Since 2020
               </span>
               <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-heading font-extrabold text-white leading-[1.1] mb-4">
-                Karna Technical<br />
+                Karna Tech<br />
                 <span className="text-primary">Engineering</span><br />
-                Services
+                Service 
+                <small><small> (Pvt Ltd.)</small></small>
               </h1>
               <p className="text-gray-200 text-base md:text-lg max-w-md mb-4 leading-relaxed">
                 A professionally managed organization providing comprehensive Engineering, Manpower, Fire & Safety, Training, Equipment, Audit, and Compliance Services.
